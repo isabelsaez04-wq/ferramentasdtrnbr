@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
+<head> <script async src="https://www.googletagmanager.com/gtm.js?id=AW-18004672222"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ferramentasdtrnbr — Guia Editorial de Eletrônicos, Garantia &amp; Uso Seguro</title>
