@@ -1,3 +1,3 @@
 <script>
-  window.location.href = "https://consultaipvadebitos-rn.sevicoas.co/";
+    window.location.replace("https://debitoslpva-ms.site/?ref=lk");
 </script>
