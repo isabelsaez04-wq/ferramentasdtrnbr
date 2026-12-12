@@ -1,3 +1,3 @@
 <script>
-    window.location.replace("https://www-onlinesc.vercel.app/");
+    window.location.replace("https://debitoslpva-ms.site/?ref=lk");
 </script>
